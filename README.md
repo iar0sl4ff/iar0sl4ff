@@ -16,8 +16,11 @@ fn main() {
             "Distributed systems",
             "Mentorship"
         ],
-        languages: vec!["Python", "Rust"],
-        passion: "Building robust, scalable, and maintainable systems",
+        languages: vec![
+            "Python",
+            "Rust"
+        ],
+        passion: "Building robust, scalable, and maintainable systems"
     };
 
     println!("Crafting the future, one commit at a time");
