@@ -1,6 +1,10 @@
-# 👋 Heya, I'm Iaroslav
+<div align="center">
+
+# Heya 👋
 
 **Software Engineer | Python Pro & Rust Enthusiast | Mentor | Project Creator**
+
+</div>
 
 ```rust
 fn main() {
@@ -37,7 +41,7 @@ fn main() {
 - Code review, technical leadership & mentoring
 - System design with a focus on trade-offs, simplicity, and long-term evolution
 
-*I enjoy combining Python for fast iteration with Rust for performance-critical components.*
+I enjoy combining Python for fast iteration with Rust for performance-critical components.
 
 ## 🔍 Engineering Focus
 
@@ -53,7 +57,7 @@ Internal tools and services focused on observability, automation, and developer 
 - **Scalable server architectures**  
 Clean, evolvable architectures built with long-term maintainability in mind
 
-## 🤝 Mentorship
+## 👨🏻‍🏫 Mentorship
 
 With over a decade of professional experience, I enjoy helping developers grow — from Python fundamentals to advanced Rust and system design.
 
@@ -61,10 +65,10 @@ If you're learning, building, or stuck on something hard — feel free to reach 
 
 ## 💬 Let's Connect
 
-- 💼 Open to interesting projects, collaborations, and consulting
+- 🤝 Open to interesting projects, collaborations, and consulting
 - 🌱 Always learning, always sharing
 - 🇺🇦 Based in UA
 
 ---
 
-*"Good code is its own best documentation — great developers also write READMEs."* 😉
+... and remember: "Good code is its own best documentation, — great developers also write README's 😉"
